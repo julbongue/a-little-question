@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+  <defs>
+    <linearGradient id="sky" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#FBF8F3"/>
+      <stop offset="0.55" stop-color="#F3E6E0"/>
+      <stop offset="1" stop-color="#E6D2CC"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.42" cy="0.4" r="0.65">
+      <stop offset="0" stop-color="#E6C3BE"/>
+      <stop offset="0.55" stop-color="#CF9DA0"/>
+      <stop offset="1" stop-color="#BE8489"/>
+    </radialGradient>
+    <linearGradient id="hillBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E3CCC6"/>
+      <stop offset="1" stop-color="#D7BBB5"/>
+    </linearGradient>
+    <linearGradient id="hillFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CBA9A5"/>
+      <stop offset="1" stop-color="#BE9794"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0.55" stop-color="#493B3A" stop-opacity="0"/>
+      <stop offset="1" stop-color="#493B3A" stop-opacity="0.12"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="1500" fill="url(#sky)"/>
+  <circle cx="760" cy="505" r="255" fill="url(#sun)" opacity="0.72"/>
+  <circle cx="760" cy="505" r="330" fill="none" stroke="#D3A5A5" stroke-opacity="0.28" stroke-width="2"/>
+
+  <path d="M0 1042c188-76 348-72 530-14 196 63 378 72 670 2v470H0Z" fill="url(#hillBack)"/>
+  <path d="M0 1194c224-86 402-44 610 12 224 60 380 38 590-18v312H0Z" fill="url(#hillFront)" opacity="0.78"/>
+  <path d="M0 1326c250-70 434-22 638 26 204 47 362 30 562-22v170H0Z" fill="#493B3A" opacity="0.1"/>
+
+  <path d="M432 420c16-13 33-16 50-8M489 400c16-12 32-14 48-6" fill="none" stroke="#493B3A" stroke-linecap="round" stroke-opacity="0.35" stroke-width="3"/>
+
+  <rect width="1200" height="1500" fill="url(#vignette)"/>
+</svg>

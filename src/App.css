@@ -1,0 +1,82 @@
+.app {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow-x: hidden;
+  overflow-x: clip;
+  background-color: var(--color-ivory);
+  background-image:
+    radial-gradient(
+      ellipse at 8% -8%,
+      rgba(234, 221, 215, 0.9) 0%,
+      rgba(234, 221, 215, 0) 58%
+    ),
+    radial-gradient(
+      ellipse at 104% 108%,
+      rgba(197, 141, 145, 0.13) 0%,
+      rgba(197, 141, 145, 0) 55%
+    );
+}
+
+.app::before {
+  position: fixed;
+  inset: clamp(9px, 1.4vw, 20px);
+  z-index: 5;
+  border: 1px solid rgba(73, 59, 58, 0.08);
+  border-radius: clamp(14px, 2vw, 26px);
+  content: "";
+  pointer-events: none;
+}
+
+.app__ambience {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.app__ambience::before,
+.app__ambience::after {
+  position: absolute;
+  border-radius: 50%;
+  content: "";
+  filter: blur(12px);
+}
+
+.app__ambience::before {
+  top: 8%;
+  right: -8%;
+  width: clamp(180px, 26vw, 380px);
+  aspect-ratio: 1;
+  background: radial-gradient(
+    circle at 40% 40%,
+    rgba(197, 141, 145, 0.12) 0%,
+    rgba(197, 141, 145, 0) 70%
+  );
+}
+
+.app__ambience::after {
+  bottom: -4%;
+  left: -6%;
+  width: clamp(160px, 22vw, 320px);
+  aspect-ratio: 1;
+  background: radial-gradient(
+    circle at 50% 50%,
+    rgba(73, 59, 58, 0.055) 0%,
+    rgba(73, 59, 58, 0) 72%
+  );
+}
+
+.app__stage {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 520px) {
+  .app::before {
+    inset: 8px;
+    border-radius: 18px;
+  }
+}

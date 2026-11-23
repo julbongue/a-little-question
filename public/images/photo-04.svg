@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#5B4B49"/>
+      <stop offset="1" stop-color="#3F3332"/>
+    </linearGradient>
+    <linearGradient id="arch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBF7F2"/>
+      <stop offset="1" stop-color="#EADDD7"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0.5" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#D3A1A2" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#D3A1A2" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1500" fill="url(#room)"/>
+  <circle cx="608" cy="488" r="300" fill="url(#light)" opacity="0.48" filter="url(#blur)"/>
+
+  <path d="M302 1328V716c0-166 134-300 300-300s300 134 300 300v612Z" fill="url(#arch)"/>
+  <path d="M344 1328V716c0-142 116-258 258-258s258 116 258 258v612" fill="none" stroke="#C58D91" stroke-opacity="0.7" stroke-width="2"/>
+
+  <circle cx="602" cy="648" r="128" fill="#D7ABAB" opacity="0.65"/>
+  <path d="M302 1328h600" stroke="#493B3A" stroke-opacity="0.22" stroke-width="2"/>
+  <path d="M420 1328v-174c0-100 82-182 182-182s182 82 182 182v174" fill="#493B3A" opacity="0.08"/>
+
+  <g fill="#F8F5F0" opacity="0.18">
+    <circle cx="130" cy="330" r="4"/>
+    <circle cx="1032" cy="252" r="3"/>
+    <circle cx="1084" cy="1110" r="5"/>
+    <circle cx="168" cy="1178" r="3"/>
+  </g>
+
+  <rect x="46" y="46" width="1108" height="1408" fill="none" stroke="#F8F5F0" stroke-opacity="0.14" stroke-width="2"/>
+</svg>

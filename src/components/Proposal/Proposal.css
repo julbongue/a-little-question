@@ -1,0 +1,200 @@
+.proposal-stage {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  min-height: 100vh;
+  min-height: 100svh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: calc(var(--safe-top) + 1.25rem) max(1rem, var(--safe-right))
+    calc(var(--safe-bottom) + 1.5rem) max(1rem, var(--safe-left));
+  animation: fade-in 700ms var(--ease-out) both;
+}
+
+.proposal-card {
+  position: relative;
+  width: min(100%, 640px);
+  overflow: hidden;
+  padding: clamp(1.8rem, 4.4vw, 3.2rem) clamp(1.15rem, 4.8vw, 3.25rem)
+    clamp(1.35rem, 3.6vw, 2.2rem);
+  border: 1px solid rgba(73, 59, 58, 0.12);
+  border-radius: clamp(22px, 4vw, 32px);
+  background: rgba(255, 253, 251, 0.72);
+  box-shadow:
+    0 34px 80px -46px rgba(73, 59, 58, 0.5),
+    0 2px 6px rgba(73, 59, 58, 0.035),
+    inset 0 1px 0 rgba(255, 255, 255, 0.75);
+  text-align: center;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  animation: rise-in 800ms var(--ease-out) 80ms both;
+}
+
+.proposal-card::before {
+  position: absolute;
+  top: 0;
+  right: 24%;
+  left: 24%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-rose) 50%,
+    transparent
+  );
+  content: "";
+  opacity: 0.7;
+}
+
+.proposal-card__question {
+  max-width: 13ch;
+  margin: 0.85rem auto 0;
+  font-family: var(--font-serif);
+  font-size: clamp(2.05rem, 7vw, 3.6rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.005em;
+  color: var(--color-espresso);
+  text-wrap: balance;
+}
+
+.proposal-card__question:focus {
+  outline: none;
+}
+
+.proposal-card__lede {
+  margin-top: 0.95rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.02rem, 2.7vw, 1.18rem);
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--color-espresso-soft);
+}
+
+.proposal__playground {
+  position: relative;
+  width: 100%;
+  height: clamp(196px, 30vh, 248px);
+  margin-top: clamp(1.1rem, 3.4vh, 1.9rem);
+}
+
+.proposal__glow {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  width: min(78%, 340px);
+  aspect-ratio: 1.9 / 1;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(234, 221, 215, 0.72) 0%,
+    rgba(234, 221, 215, 0) 72%
+  );
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.proposal__yes {
+  position: absolute;
+  top: 33%;
+  left: 50%;
+  z-index: 3;
+  transform: translate(-50%, -50%);
+}
+
+.proposal__no {
+  position: absolute;
+  top: 76%;
+  left: 50%;
+  z-index: 2;
+  transform: translate(-50%, -50%);
+  transition:
+    left 430ms var(--ease-soft),
+    top 430ms var(--ease-soft),
+    background-color 250ms ease,
+    border-color 250ms ease,
+    color 250ms ease,
+    box-shadow 250ms ease;
+  will-change: left, top;
+}
+
+.proposal__message {
+  display: flex;
+  min-height: 3em;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.1rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 2.9vw, 1.22rem);
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--color-espresso-soft);
+}
+
+.proposal__message-text {
+  animation: message-in 420ms var(--ease-out) both;
+  text-wrap: balance;
+}
+
+.proposal-stage__signature {
+  margin-top: clamp(1.1rem, 3vh, 1.7rem);
+  font-family: var(--font-serif);
+  font-size: 0.98rem;
+  font-style: italic;
+  letter-spacing: 0.015em;
+  color: var(--color-espresso-soft);
+  animation: fade-in 900ms ease 400ms both;
+}
+
+@keyframes message-in {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 480px) {
+  .proposal__yes {
+    top: 48%;
+    left: calc(50% - 88px);
+  }
+
+  .proposal__no {
+    top: 48%;
+    left: calc(50% + 94px);
+  }
+}
+
+@media (max-height: 640px) {
+  .proposal-stage__signature {
+    display: none;
+  }
+}
+
+@media (max-height: 640px) and (max-width: 479px) {
+  .proposal__playground {
+    height: 188px;
+  }
+
+  .proposal-card__lede {
+    margin-top: 0.6rem;
+  }
+
+  .proposal__message {
+    min-height: 2.6em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .proposal__no {
+    transition:
+      background-color 250ms ease,
+      border-color 250ms ease,
+      color 250ms ease;
+  }
+}
