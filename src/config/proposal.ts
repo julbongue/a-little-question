@@ -7,7 +7,7 @@ import type { ProposalConfig } from "../types/proposal";
 export const proposalConfig: ProposalConfig = {
   // Personalização principal
   recipientName: "Josie", //Nome da pessoa
-  senderName: "Rodrigo",
+  senderName: "Roddy",
   question: "Queres namorar comigo?",
   envelopeMessage: "Tens uma carta especial.",
   envelopeHint: "Clica no envelope para a abrir",
