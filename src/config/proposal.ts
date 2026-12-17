@@ -6,18 +6,18 @@ import type { ProposalConfig } from "../types/proposal";
  */
 export const proposalConfig: ProposalConfig = {
   // Personalização principal
-  recipientName: "Nome da pessoa",
-  senderName: "O teu nome",
+  recipientName: "Josie", //Nome da pessoa
+  senderName: "Rodrigo",
   question: "Queres namorar comigo?",
   envelopeMessage: "Tens uma carta especial.",
-  envelopeHint: "Carrega no envelope para a abrir",
+  envelopeHint: "Clica no envelope para a abrir",
   yesLabel: "Sim",
   noLabel: "Não",
 
   // Ecrã final
   successTitle: "Sabia que dirias sim.",
   successMessage:
-    "Obrigado por fazeres parte dos meus dias. Esta é apenas a primeira página da nossa história — e mal posso esperar por escrever o resto contigo.",
+    "Obrigado por fazeres parte dos meus dias. Esta é apenas a primeira página da nossa história — e mal posso esperar por escrever o resto contigo. \nEmbaixo estão as fotos que ainda não tiramos.",
   successSignature: "Com todo o meu carinho,",
 
   // Mensagens mostradas quando se tenta escolher "Não".
